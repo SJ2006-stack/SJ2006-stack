@@ -16,6 +16,9 @@ On Telco-DPR, I compared vector, hybrid, structured, and graph retrieval using t
 
 ## Selected open source contributions
 
+[![Open source contributions over the last eight weeks](./contributions.svg)](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ASJ2006-stack+-user%3ASJ2006-stack&type=pullrequests)
+
+
 | Project | Merged work |
 | --- | --- |
 | **SelfGraph** | Made both SDKs identify invalid entities in batch errors and aligned TypeScript validation for non-finite scores with Python. [Batch validation](https://github.com/hydra-db/selfgraph/pull/1737) · [SDK parity](https://github.com/hydra-db/selfgraph/pull/1669) |
