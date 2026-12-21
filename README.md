@@ -1,42 +1,45 @@
-# Hi, I'm Shriansh Jaiswal
+# Hi! I'm Shriansh Jaiswal
 
-I'm a Mechanical Engineering undergrad at IIT Delhi ('28) and a coordinator at DevClub. I build AI agents, retrieval systems, and tools for evaluating them. I like tracing a bad answer back to the step that caused it, whether that's a missing source, the wrong table column, or an SDK accepting input it should reject.
+I'm a Mechanical Engineering undergraduate at IIT Delhi, graduating in 2028, and a Coordinator at DevClub, IIT Delhi. I spend most of my time building AI agents and the tools around them — voice, chat, multi-agent systems, and a lot of tinkering in between.
 
-[Website](https://shrianshjaiswal.me) · [LinkedIn](https://www.linkedin.com/in/shriansh-jaiswal) · [Email](mailto:me1240194@iitd.ac.in)
+Here are a few things I'm into:
 
-## Recent work
+- Building AI agents that do actual work — errands, research, meetings — not just chat
+- MCP servers and tooling for LLMs
+- Benchmarking the things I build, and figuring out where they break
+- Cybersecurity and CTFs (ScytheCTF, Key of Krypton, Kronos)
+- Open source contribution
+- Hackathons — building fast, with a team, under a deadline
 
-### SPECTRA · Auditing wireless simulation inputs against 3GPP reports
+## stuff i've worked with:
 
-A simulator parameter can appear in the right table and still be wrong for the selected configuration. SPECTRA checks proposed inputs against versioned 3GPP reports and shows the source cell an engineer can use to verify the decision. It uses SelfGraph to structure report facts and HydraDB to follow references between sections and tables.
+![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/sql-%2300758F.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Bash](https://img.shields.io/badge/bash-%234EAA25.svg?style=for-the-badge&logo=gnubash&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-%231C3C3C.svg?style=for-the-badge&logo=langgraph&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
+![Next JS](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
 
-On Telco-DPR, I compared vector, hybrid, structured, and graph retrieval using the same model and three-excerpt limit. Across 519 questions with reference answers, graph retrieval got **185 exact answers** versus **103 for vector RAG** and **184 for structured retrieval without the graph**. The graph helped recover evidence in individual cases, while the aggregate accuracy was nearly identical to structured retrieval and average latency rose from 2.80 to 4.65 seconds.
+## Some Projects
 
-[Repo and benchmark](https://github.com/SJ2006-stack/spectra-3gpp) · [Guided demo](https://spectra-live.shrianshjaiswal.me/)
+Check out the pinned repos below — a few favourites:
 
-## Selected open source contributions
+- **Scout** — a live voice + chat personal agent for life errands. It can look at your screen when you let it (one screenshot at a time, nothing stored), keeps secrets masked, and never follows instructions it finds written on a screen.
+- **Ajax (enterpriserag)** — my benchmarking setup for enterprise RAG: a six-layer pipeline run against EnterpriseRAG-Bench and Salesforce HERB, with every scored run logged, mostly so I can see exactly where retrieval pipelines fail.
+- **HN Intelligence MCP** — an MCP server that gives LLMs ranked Hacker News signal: 11 FastMCP tools, with sentiment and anomaly detection done before the model reads anything.
+- **GTMaxxin** — an 11-agent LangGraph swarm for go-to-market research, with parallel orchestration and live tracing.
+- **Jazz-Wall** — real-time multilingual meeting transcription that pauses when you start talking and writes up notes when you don't.
 
-[![Open source contributions over the last eight weeks](./contributions.svg)](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3ASJ2006-stack+-user%3ASJ2006-stack&type=pullrequests)
+More on my website: [shrianshjaiswal.me](https://shrianshjaiswal.me)
 
+## Reach Me Here
 
-| Project | Merged work |
-| --- | --- |
-| **SelfGraph** | Made both SDKs identify invalid entities in batch errors and aligned TypeScript validation for non-finite scores with Python. [Batch validation](https://github.com/hydra-db/selfgraph/pull/1737) · [SDK parity](https://github.com/hydra-db/selfgraph/pull/1669) |
-| **SelfGraph** | Fixed citation sentence splitting after closing punctuation and corrected how Python bindings shadow a router prefix. [Citation parsing](https://github.com/hydra-db/selfgraph/pull/1668) · [Router analysis](https://github.com/hydra-db/selfgraph/pull/1670) |
-| **HydraDB** | Clarified when bulk writes using UNWIND are safe to retry, so callers can reason about replaying a batch. [Retry behavior](https://github.com/hydra-db/hydradb/pull/457) |
-| **CoMemor** | Fixed approval resolution to use the most recent decision and corrected detection of Windows drive-relative paths. [Approval handling](https://github.com/CoMemor/CoMemor/pull/47) · [Windows paths](https://github.com/CoMemor/CoMemor/pull/48) |
-
-[Browse all my merged public PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASJ2006-stack&type=pullrequests)
-
-## More projects
-
-| Project | What I built |
-| --- | --- |
-| [Scout](https://github.com/SJ2006-stack/scout) | A live voice and chat agent for everyday errands. Screen access requires consent for each screenshot, secrets are masked, and text found on screen is treated as data. |
-| [Jazzwall](https://github.com/SJ2006-stack/jazzwall) | Multilingual meeting transcription that streams audio over WebSockets in 100 ms chunks and exports structured notes as Markdown and JSON for other tools to use. |
-| [Ajax](https://github.com/SJ2006-stack/Ajax) | An enterprise RAG benchmark harness with a six-layer pipeline, deterministic scoring, and an append-only run log. It uses EnterpriseRAG-Bench and Salesforce HERB to investigate where retrieval breaks. |
-| [HN Intelligence MCP](https://github.com/SJ2006-stack/hn-intelligence-mcp) | A FastMCP server with 11 tools that rank Hacker News stories and compute sentiment and anomaly signals before passing results to an LLM. |
-| [Harbor Safety Envs](https://github.com/SJ2006-stack/harbor-safety-envs) | A standalone set of environments for evaluating agent safety with Harbor. |
-| [GTMaxxin](https://github.com/SJ2006-stack/GTMaxxin---an-agent-swarm-to-get-the-leads) | An 11-agent LangGraph system for go-to-market research with parallel execution and live traces. |
-
-I work mostly in Python and TypeScript, with FastAPI, FastMCP, LangGraph, and Next.js.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shriansh-jaiswal)
+[![Email](https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:me1240194@iitd.ac.in)
+[![Website](https://img.shields.io/badge/Website-%23000000.svg?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shrianshjaiswal.me)
