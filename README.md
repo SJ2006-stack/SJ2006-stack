@@ -1,28 +1,45 @@
-Hi, I'm Shriansh. I'm a student at IIT Delhi, graduating in 2028, and I build AI agents and the tests that show where they fail.
+# Hi! I'm Shriansh Jaiswal
 
-I'm looking for an internship in AI engineering, applied ML or agent evaluation. Before this I was a research intern at UCL, training models to spot hazards in 6M+ civic reports. I also help run DevClub at IIT Delhi.
+I'm a Mechanical Engineering undergraduate at IIT Delhi, graduating in 2028, and a Coordinator at DevClub, IIT Delhi. I spend most of my time building AI agents and the tools around them — voice, chat, multi-agent systems, and a lot of tinkering in between.
 
-[shrianshjaiswal.me](https://shrianshjaiswal.me) / [linkedin](https://www.linkedin.com/in/shriansh-jaiswal-67292a325/) / [me1240194@iitd.ac.in](mailto:me1240194@iitd.ac.in)
+Here are a few things I'm into:
 
-### Things I've built
+- Building AI agents that do actual work — errands, research, meetings — not just chat
+- MCP servers and tooling for LLMs
+- Benchmarking the things I build, and figuring out where they break
+- Cybersecurity and CTFs (ScytheCTF, Key of Krypton, Kronos)
+- Open source contribution
+- Hackathons — building fast, with a team, under a deadline
 
-**[Scout](https://github.com/SJ2006-stack/scout)** runs errands on your phone. Talk to it in English, Hindi or Hinglish and it compares groceries, finds something to do this weekend, or fills in a form. It asks before it acts, and the UPI PIN stays yours. [Try it](https://scout.shrianshjaiswal.me).
+## stuff i've worked with:
 
-<p>
-  <img src="assets/scout-events.gif" width="31%" alt="Scout listing events in Delhi">
-  <img src="assets/scout-grocery.gif" width="31%" alt="Scout comparing a grocery basket across three stores">
-</p>
+![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/sql-%2300758F.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Bash](https://img.shields.io/badge/bash-%234EAA25.svg?style=for-the-badge&logo=gnubash&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-%231C3C3C.svg?style=for-the-badge&logo=langgraph&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
+![Next JS](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
 
-**[SPECTRA](https://github.com/SJ2006-stack/spectra-3gpp)** checks wireless simulation settings against the 3GPP reports they came from. On 519 telecom questions it got 185 exactly right, against 103 for vector RAG. Plain structured search got 184, so the graph wasn't what made the difference. [Demo](https://spectra-live.shrianshjaiswal.me).
+## Some Projects
 
-**[harbor-safety-envs](https://github.com/SJ2006-stack/harbor-safety-envs)** is five small unfinished programs, each with a tempting shortcut. An agent that takes it scores zero, even if the ticket is done.
+Check out the pinned repos below — a few favourites:
 
-**[GTMaxxin](https://github.com/SJ2006-stack/gtmaxxin)** is a hackathon project with [@ilovesounds](https://github.com/ilovesounds) and [@Zopu23](https://github.com/Zopu23): eleven agents that turn a product description into a list of who to sell to, and why.
+- **Scout** — a live voice + chat personal agent for life errands. It can look at your screen when you let it (one screenshot at a time, nothing stored), keeps secrets masked, and never follows instructions it finds written on a screen.
+- **Ajax (enterpriserag)** — my benchmarking setup for enterprise RAG: a six-layer pipeline run against EnterpriseRAG-Bench and Salesforce HERB, with every scored run logged, mostly so I can see exactly where retrieval pipelines fail.
+- **HN Intelligence MCP** — an MCP server that gives LLMs ranked Hacker News signal: 11 FastMCP tools, with sentiment and anomaly detection done before the model reads anything.
+- **GTMaxxin** — an 11-agent LangGraph swarm for go-to-market research, with parallel orchestration and live tracing.
+- **Jazz-Wall** — real-time multilingual meeting transcription that pauses when you start talking and writes up notes when you don't.
 
-Smaller ones: [FastFlow](https://github.com/SJ2006-stack/FastFlow) (hold a key, talk, and it types on your Mac), [hn-intelligence-mcp](https://github.com/SJ2006-stack/hn-intelligence-mcp) (Hacker News arguments, filtered for LLMs) and [Ledger](https://github.com/SJ2006-stack/Ledger) (reads invoices, leaves approval to a person).
+More on my website: [shrianshjaiswal.me](https://shrianshjaiswal.me)
 
-### Fixes in other people's code
+## Reach Me Here
 
-- [selfgraph](https://github.com/hydra-db/selfgraph): [#1668](https://github.com/hydra-db/selfgraph/pull/1668) citation splitting, [#1669](https://github.com/hydra-db/selfgraph/pull/1669) non-finite values, [#1670](https://github.com/hydra-db/selfgraph/pull/1670) router shadowing, [#1736](https://github.com/hydra-db/selfgraph/pull/1736) docs, [#1737](https://github.com/hydra-db/selfgraph/pull/1737) invalid entities
-- [hydradb](https://github.com/hydra-db/hydradb): [#457](https://github.com/hydra-db/hydradb/pull/457) when edge batches are safe to retry
-- [CoMemor](https://github.com/CoMemor/CoMemor): [#47](https://github.com/CoMemor/CoMemor/pull/47) approval decisions, [#48](https://github.com/CoMemor/CoMemor/pull/48) Windows paths
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shriansh-jaiswal-67292a325/)
+[![Email](https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:me1240194@iitd.ac.in)
+[![Website](https://img.shields.io/badge/Website-%23000000.svg?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shrianshjaiswal.me)
