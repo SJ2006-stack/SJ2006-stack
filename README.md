@@ -1,11 +1,4 @@
-I study mechanical engineering at IIT Delhi and spend most of my time on AI agents. The two overlap more than you'd think: in both, you load the thing until it fails, then work out why.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tensile-test-dark.png">
-  <img src="assets/tensile-test-light.png" width="100%" alt="A stress-strain curve for an AI agent. It holds up in the demo, yields when it takes its first shortcut, peaks when it says it's finished, and snaps when it meets a real user.">
-</picture>
-
-<sub><i>Fig. 1. Tensile test of an AI agent. Not to scale.</i></sub>
+Hi, I'm Shriansh. I'm a student at IIT Delhi, graduating in 2028, and I build AI agents and the tests that show where they fail.
 
 I'm looking for an internship in AI engineering, applied ML or agent evaluation. Before this I was a research intern at UCL, training models to spot hazards in 6M+ civic reports. I also help run DevClub at IIT Delhi.
 
