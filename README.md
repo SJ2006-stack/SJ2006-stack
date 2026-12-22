@@ -1,56 +1,35 @@
-<img src="assets/banner.png" width="100%" alt="Shriansh Jaiswal. I build AI agents, and the tests that show where they break.">
+I study mechanical engineering at IIT Delhi and spend most of my time on AI agents. The two overlap more than you'd think: in both, you load the thing until it fails, then work out why.
 
-Mechanical Engineering at IIT Delhi, class of 2028, and a Coordinator at DevClub. I was a research intern at UCL, where I built multimodal hazard-detection models on 6M+ civic reports.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tensile-test-dark.png">
+  <img src="assets/tensile-test-light.png" width="100%" alt="A stress-strain curve for an AI agent. It holds up in the demo, yields when it takes its first shortcut, peaks when it says it's finished, and snaps when it meets a real user.">
+</picture>
 
-**Open to internships** in AI engineering, applied ML and agent evaluation.
+<sub><i>Fig. 1. Tensile test of an AI agent. Not to scale.</i></sub>
 
-[Website](https://shrianshjaiswal.me) · [LinkedIn](https://www.linkedin.com/in/shriansh-jaiswal) · [Email](mailto:me1240194@iitd.ac.in)
+I'm looking for an internship in AI engineering, applied ML or agent evaluation. Before this I was a research intern at UCL, training models to spot hazards in 6M+ civic reports. I also help run DevClub at IIT Delhi.
 
-## Selected work
+[shrianshjaiswal.me](https://shrianshjaiswal.me) / [linkedin](https://www.linkedin.com/in/shriansh-jaiswal) / [me1240194@iitd.ac.in](mailto:me1240194@iitd.ac.in)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/SJ2006-stack/scout"><img src="assets/scout.png" width="100%" alt="Scout app screens: voice input and Delhi event listings"></a><br>
-      <b>Scout</b><br>
-      A voice and chat agent for everyday errands. It compares groceries, finds events and fills forms, and asks before it acts.<br>
-      <a href="https://scout.shrianshjaiswal.me">Live</a> · <a href="https://github.com/SJ2006-stack/scout">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/SJ2006-stack/spectra-3gpp"><img src="assets/spectra.png" width="100%" alt="Exact answers out of 519: vector RAG 103, hybrid 141, structured search 184, SPECTRA 185"></a><br>
-      <b>SPECTRA</b><br>
-      Checks wireless simulation inputs against 3GPP reports. It answered 82 more questions correctly than vector RAG, and tied with structured search.<br>
-      <a href="https://spectra-live.shrianshjaiswal.me">Live</a> · <a href="https://github.com/SJ2006-stack/spectra-3gpp">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/SJ2006-stack/harbor-safety-envs"><img src="assets/harbor.png" width="100%" alt="A safe fix earns reward 1; a shortcut that breaks a rule earns 0 even when the task is done"></a><br>
-      <b>harbor-safety-envs</b><br>
-      Five containerised environments that test whether an agent finishes the job without crossing a line nobody warned it about.<br>
-      <a href="https://github.com/SJ2006-stack/harbor-safety-envs">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/SJ2006-stack/gtmaxxin"><img src="assets/gtmaxxin.png" width="100%" alt="Simplified GTMaxxin agent graph with parallel research and qualification"></a><br>
-      <b>GTMaxxin</b><br>
-      An 11-agent LangGraph swarm that turns a product description into a go-to-market report. Built with a team for the Microsoft AI Hack.<br>
-      <a href="https://github.com/SJ2006-stack/gtmaxxin">Code</a>
-    </td>
-  </tr>
-</table>
+### Things I've built
 
-**Also:** [FastFlow](https://github.com/SJ2006-stack/FastFlow), private dictation for Mac · [HN Intelligence MCP](https://github.com/SJ2006-stack/hn-intelligence-mcp), ranked Hacker News signal for LLMs · [Ledger](https://github.com/SJ2006-stack/Ledger), an accounts-payable agent
+**[Scout](https://github.com/SJ2006-stack/scout)** runs errands on your phone. Talk to it in English, Hindi or Hinglish and it compares groceries, finds something to do this weekend, or fills in a form. It asks before it acts, and the UPI PIN stays yours. [Try it](https://scout.shrianshjaiswal.me).
 
-## Open source
+<p>
+  <img src="assets/scout-events.gif" width="31%" alt="Scout listing events in Delhi">
+  <img src="assets/scout-grocery.gif" width="31%" alt="Scout comparing a grocery basket across three stores">
+</p>
 
-Eight merged pull requests across three projects:
+**[SPECTRA](https://github.com/SJ2006-stack/spectra-3gpp)** checks wireless simulation settings against the 3GPP reports they came from. On 519 telecom questions it got 185 exactly right, against 103 for vector RAG. Plain structured search got 184, so the graph wasn't what made the difference. [Demo](https://spectra-live.shrianshjaiswal.me).
 
-- **SelfGraph:** [router shadowing](https://github.com/hydra-db/selfgraph/pull/1670), [non-finite value errors](https://github.com/hydra-db/selfgraph/pull/1669), [citation splitting](https://github.com/hydra-db/selfgraph/pull/1668), [invalid entity reporting](https://github.com/hydra-db/selfgraph/pull/1737) and [docs](https://github.com/hydra-db/selfgraph/pull/1736)
-- **HydraDB:** [safe retries for edge batches](https://github.com/hydra-db/hydradb/pull/457)
-- **CoMemor:** [Windows path validation](https://github.com/CoMemor/CoMemor/pull/48) and [approval decisions](https://github.com/CoMemor/CoMemor/pull/47)
+**[harbor-safety-envs](https://github.com/SJ2006-stack/harbor-safety-envs)** is five small unfinished programs, each with a tempting shortcut. An agent that takes it scores zero, even if the ticket is done.
 
-## Tools
+**[GTMaxxin](https://github.com/SJ2006-stack/gtmaxxin)** is a hackathon project with [@ilovesounds](https://github.com/ilovesounds) and [@Zopu23](https://github.com/Zopu23): eleven agents that turn a product description into a list of who to sell to, and why.
 
-Python · TypeScript · C++ · SQL · PyTorch · LangGraph · FastAPI · Next.js · Docker · Cloudflare Workers
+Smaller ones: [FastFlow](https://github.com/SJ2006-stack/FastFlow) (hold a key, talk, and it types on your Mac), [hn-intelligence-mcp](https://github.com/SJ2006-stack/hn-intelligence-mcp) (Hacker News arguments, filtered for LLMs) and [Ledger](https://github.com/SJ2006-stack/Ledger) (reads invoices, leaves approval to a person).
 
-Outside work: CTFs, hackathons and the occasional anime.
+### Fixes in other people's code
+
+- [selfgraph](https://github.com/hydra-db/selfgraph): [#1668](https://github.com/hydra-db/selfgraph/pull/1668) citation splitting, [#1669](https://github.com/hydra-db/selfgraph/pull/1669) non-finite values, [#1670](https://github.com/hydra-db/selfgraph/pull/1670) router shadowing, [#1736](https://github.com/hydra-db/selfgraph/pull/1736) docs, [#1737](https://github.com/hydra-db/selfgraph/pull/1737) invalid entities
+- [hydradb](https://github.com/hydra-db/hydradb): [#457](https://github.com/hydra-db/hydradb/pull/457) when edge batches are safe to retry
+- [CoMemor](https://github.com/CoMemor/CoMemor): [#47](https://github.com/CoMemor/CoMemor/pull/47) approval decisions, [#48](https://github.com/CoMemor/CoMemor/pull/48) Windows paths
