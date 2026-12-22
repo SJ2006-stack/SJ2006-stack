@@ -1,45 +1,56 @@
-# Hi! I'm Shriansh Jaiswal
+<img src="assets/banner.png" width="100%" alt="Shriansh Jaiswal. I build AI agents, and the tests that show where they break.">
 
-I'm a Mechanical Engineering undergraduate at IIT Delhi, graduating in 2028, and a Coordinator at DevClub, IIT Delhi. I spend most of my time building AI agents and the tools around them — voice, chat, multi-agent systems, and a lot of tinkering in between.
+Mechanical Engineering at IIT Delhi, class of 2028, and a Coordinator at DevClub. I was a research intern at UCL, where I built multimodal hazard-detection models on 6M+ civic reports.
 
-Here are a few things I'm into:
+**Open to internships** in AI engineering, applied ML and agent evaluation.
 
-- Building AI agents that do actual work — errands, research, meetings — not just chat
-- MCP servers and tooling for LLMs
-- Benchmarking the things I build, and figuring out where they break
-- Cybersecurity and CTFs (ScytheCTF, Key of Krypton, Kronos)
-- Open source contribution
-- Hackathons — building fast, with a team, under a deadline
+[Website](https://shrianshjaiswal.me) · [LinkedIn](https://www.linkedin.com/in/shriansh-jaiswal) · [Email](mailto:me1240194@iitd.ac.in)
 
-## stuff i've worked with:
+## Selected work
 
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/sql-%2300758F.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Bash](https://img.shields.io/badge/bash-%234EAA25.svg?style=for-the-badge&logo=gnubash&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-%231C3C3C.svg?style=for-the-badge&logo=langgraph&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SJ2006-stack/scout"><img src="assets/scout.png" width="100%" alt="Scout app screens: voice input and Delhi event listings"></a><br>
+      <b>Scout</b><br>
+      A voice and chat agent for everyday errands. It compares groceries, finds events and fills forms, and asks before it acts.<br>
+      <a href="https://scout.shrianshjaiswal.me">Live</a> · <a href="https://github.com/SJ2006-stack/scout">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SJ2006-stack/spectra-3gpp"><img src="assets/spectra.png" width="100%" alt="Exact answers out of 519: vector RAG 103, hybrid 141, structured search 184, SPECTRA 185"></a><br>
+      <b>SPECTRA</b><br>
+      Checks wireless simulation inputs against 3GPP reports. It answered 82 more questions correctly than vector RAG, and tied with structured search.<br>
+      <a href="https://spectra-live.shrianshjaiswal.me">Live</a> · <a href="https://github.com/SJ2006-stack/spectra-3gpp">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SJ2006-stack/harbor-safety-envs"><img src="assets/harbor.png" width="100%" alt="A safe fix earns reward 1; a shortcut that breaks a rule earns 0 even when the task is done"></a><br>
+      <b>harbor-safety-envs</b><br>
+      Five containerised environments that test whether an agent finishes the job without crossing a line nobody warned it about.<br>
+      <a href="https://github.com/SJ2006-stack/harbor-safety-envs">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SJ2006-stack/gtmaxxin"><img src="assets/gtmaxxin.png" width="100%" alt="Simplified GTMaxxin agent graph with parallel research and qualification"></a><br>
+      <b>GTMaxxin</b><br>
+      An 11-agent LangGraph swarm that turns a product description into a go-to-market report. Built with a team for the Microsoft AI Hack.<br>
+      <a href="https://github.com/SJ2006-stack/gtmaxxin">Code</a>
+    </td>
+  </tr>
+</table>
 
-## Some Projects
+**Also:** [FastFlow](https://github.com/SJ2006-stack/FastFlow), private dictation for Mac · [HN Intelligence MCP](https://github.com/SJ2006-stack/hn-intelligence-mcp), ranked Hacker News signal for LLMs · [Ledger](https://github.com/SJ2006-stack/Ledger), an accounts-payable agent
 
-Check out the pinned repos below — a few favourites:
+## Open source
 
-- **Scout** — a live voice + chat personal agent for life errands. It can look at your screen when you let it (one screenshot at a time, nothing stored), keeps secrets masked, and never follows instructions it finds written on a screen.
-- **Ajax (enterpriserag)** — my benchmarking setup for enterprise RAG: a six-layer pipeline run against EnterpriseRAG-Bench and Salesforce HERB, with every scored run logged, mostly so I can see exactly where retrieval pipelines fail.
-- **HN Intelligence MCP** — an MCP server that gives LLMs ranked Hacker News signal: 11 FastMCP tools, with sentiment and anomaly detection done before the model reads anything.
-- **GTMaxxin** — an 11-agent LangGraph swarm for go-to-market research, with parallel orchestration and live tracing.
-- **Jazz-Wall** — real-time multilingual meeting transcription that pauses when you start talking and writes up notes when you don't.
+Eight merged pull requests across three projects:
 
-More on my website: [shrianshjaiswal.me](https://shrianshjaiswal.me)
+- **SelfGraph:** [router shadowing](https://github.com/hydra-db/selfgraph/pull/1670), [non-finite value errors](https://github.com/hydra-db/selfgraph/pull/1669), [citation splitting](https://github.com/hydra-db/selfgraph/pull/1668), [invalid entity reporting](https://github.com/hydra-db/selfgraph/pull/1737) and [docs](https://github.com/hydra-db/selfgraph/pull/1736)
+- **HydraDB:** [safe retries for edge batches](https://github.com/hydra-db/hydradb/pull/457)
+- **CoMemor:** [Windows path validation](https://github.com/CoMemor/CoMemor/pull/48) and [approval decisions](https://github.com/CoMemor/CoMemor/pull/47)
 
-## Reach Me Here
+## Tools
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shriansh-jaiswal)
-[![Email](https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:me1240194@iitd.ac.in)
-[![Website](https://img.shields.io/badge/Website-%23000000.svg?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shrianshjaiswal.me)
+Python · TypeScript · C++ · SQL · PyTorch · LangGraph · FastAPI · Next.js · Docker · Cloudflare Workers
+
+Outside work: CTFs, hackathons and the occasional anime.
