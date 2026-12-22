@@ -9,7 +9,7 @@ I study mechanical engineering at IIT Delhi and spend most of my time on AI agen
 
 I'm looking for an internship in AI engineering, applied ML or agent evaluation. Before this I was a research intern at UCL, training models to spot hazards in 6M+ civic reports. I also help run DevClub at IIT Delhi.
 
-[shrianshjaiswal.me](https://shrianshjaiswal.me) / [linkedin](https://www.linkedin.com/in/shriansh-jaiswal) / [me1240194@iitd.ac.in](mailto:me1240194@iitd.ac.in)
+[shrianshjaiswal.me](https://shrianshjaiswal.me) / [linkedin](https://www.linkedin.com/in/shriansh-jaiswal-67292a325/) / [me1240194@iitd.ac.in](mailto:me1240194@iitd.ac.in)
 
 ### Things I've built
 
