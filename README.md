@@ -8,7 +8,7 @@ Here are a few things I'm into:
 - MCP servers and tooling for LLMs
 - Benchmarking the things I build, and figuring out where they break
 - Cybersecurity and CTFs (ScytheCTF, Key of Krypton, Kronos)
-- Open source contribution
+- Open source contribution — 8 merged PRs across SelfGraph, HydraDB and CoMemor
 - Hackathons — building fast, with a team, under a deadline
 
 ## stuff i've worked with:
@@ -31,10 +31,12 @@ Here are a few things I'm into:
 Check out the pinned repos below — a few favourites:
 
 - **Scout** — a live voice + chat personal agent for life errands. It can look at your screen when you let it (one screenshot at a time, nothing stored), keeps secrets masked, and never follows instructions it finds written on a screen.
-- **Ajax (enterpriserag)** — my benchmarking setup for enterprise RAG: a six-layer pipeline run against EnterpriseRAG-Bench and Salesforce HERB, with every scored run logged, mostly so I can see exactly where retrieval pipelines fail.
-- **HN Intelligence MCP** — an MCP server that gives LLMs ranked Hacker News signal: 11 FastMCP tools, with sentiment and anomaly detection done before the model reads anything.
+- **SPECTRA** — checks wireless simulation settings against the 3GPP reports they came from. On 519 telecom questions it got 185 exactly right, against 103 for vector RAG.
+- **harbor-safety-envs** — five sandboxed environments that test whether an AI agent finishes the job without taking an unsafe shortcut. Graded on what the agent did, not what it said.
 - **GTMaxxin** — an 11-agent LangGraph swarm for go-to-market research, with parallel orchestration and live tracing.
-- **Jazz-Wall** — real-time multilingual meeting transcription that pauses when you start talking and writes up notes when you don't.
+- **FastFlow** — private push-to-talk dictation for Mac: hold a key, speak, and the text lands where you're typing. Runs on free local models or your own API key.
+- **HN Intelligence MCP** — an MCP server that gives LLMs ranked Hacker News signal: 11 FastMCP tools, with sentiment and anomaly detection done before the model reads anything.
+- **Ledger** — an accounts-payable agent that reads an invoice, checks it against the purchase order, and leaves the final approval to a person.
 
 More on my website: [shrianshjaiswal.me](https://shrianshjaiswal.me)
 
